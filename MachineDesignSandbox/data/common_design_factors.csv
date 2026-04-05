@@ -1,0 +1,6 @@
+Parameter,TypicalRange,Notes
+Gear_mesh_efficiency,0.94-0.99,Depends on type lubrication finish
+Worm_efficiency,0.30-0.95,Strongly dependent on lead angle and friction
+Helical_helix_angle_deg,15-30,Higher angle increases axial thrust
+Belt_friction_mu,0.20-0.40,Material and contamination dependent
+Clutch_friction_mu,0.25-0.45,Material and temperature dependent

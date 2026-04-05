@@ -1,0 +1,6 @@
+Material,Sy_MPa,Se_MPa,E_GPa,G_GPa,Notes
+AISI_1020_CD,350,170,205,79,Low carbon steel
+AISI_1045_CD,530,260,205,80,Common shaft steel
+AISI_4140_QT,850,400,210,80,High strength alloy steel
+Gray_Cast_Iron,170,70,110,44,Good damping and compression
+Al_6061_T6,275,95,69,26,Lightweight general purpose
